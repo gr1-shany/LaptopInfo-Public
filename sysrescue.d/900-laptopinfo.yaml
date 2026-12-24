@@ -1,0 +1,2 @@
+autoterminal:
+  tty1: "/usr/bin/bash /run/archiso/bootmnt/laptopinfo-auto.sh"
